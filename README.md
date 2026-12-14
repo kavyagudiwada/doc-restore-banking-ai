@@ -12,6 +12,18 @@
 
 ---
 
+## 📸 Screenshots
+
+> Add your UI screenshots to a `screenshots/` folder and uncomment/update the lines below.
+
+<!--
+![Dashboard](screenshots/dashboard.png)
+![Restoration Workspace](screenshots/workspace.png)
+![Audit Report](screenshots/report.png)
+-->
+
+---
+
 ## 🏛 Key Features
 
 ### 3.1 Core Features (Must)
