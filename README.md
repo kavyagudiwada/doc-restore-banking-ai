@@ -17,9 +17,6 @@
 ### Restoration Studio
 ![Restoration Studio](screenshots/dashboard.png)
 
-### API Docs
-![API Docs](screenshots/api-docs.png)
-
 ---
 
 ## 🏛 Key Features
