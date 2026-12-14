@@ -73,7 +73,7 @@
 |---|---|
 | **Frontend** | React 18, TypeScript, Tailwind CSS, Lucide React, Vite |
 | **Backend API** | Python 3.14, FastAPI, Uvicorn, SQLite3 |
-| **Image Processing** | OpenCV (`cv2`), NumPy, Pillow, Scipy |
+| **Image Processing** | OpenCV (`cv2`), NumPy, Pillow |
 | **Deep Learning** | PyTorch (`torch`), NAFNet (Nonlinear Activation Free Network) |
 | **OCR Engine** | Tesseract OCR v5.5 (`pytesseract`) |
 | **Accuracy Metrics** | Character Error Rate (CER) and Word Error Rate (WER) using `jiwer` |
