@@ -14,13 +14,11 @@
 
 ## 📸 Screenshots
 
-> Add your UI screenshots to a `screenshots/` folder and uncomment/update the lines below.
+### Restoration Studio
+![Restoration Studio](screenshots/dashboard.png)
 
-<!--
-![Dashboard](screenshots/dashboard.png)
-![Restoration Workspace](screenshots/workspace.png)
-![Audit Report](screenshots/report.png)
--->
+### API Docs
+![API Docs](screenshots/api-docs.png)
 
 ---
 
